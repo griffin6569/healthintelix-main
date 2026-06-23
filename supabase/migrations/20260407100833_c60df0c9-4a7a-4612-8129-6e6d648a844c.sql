@@ -1,0 +1,1 @@
+ALTER TABLE public.weather_data ADD CONSTRAINT weather_data_location_date_key UNIQUE (location, date);

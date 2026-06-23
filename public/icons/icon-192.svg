@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="markFill192" x1="20" y1="16" x2="154" y2="158" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1AC8DB"/>
+      <stop offset="1" stop-color="#0B7495"/>
+    </linearGradient>
+    <linearGradient id="markStroke192" x1="26" y1="18" x2="156" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#77F4FF"/>
+      <stop offset="1" stop-color="#1AC8DB"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="44" fill="#08111d"/>
+  <rect x="18" y="18" width="156" height="156" rx="34" fill="#1AC8DB" opacity=".09"/>
+  <path d="M96 30c-23.75 0-43 19.12-43 42.55 0 30.18 37.4 56.01 43 59.92 5.6-3.91 43-29.74 43-59.92C139 49.12 119.75 30 96 30Z" fill="url(#markFill192)" opacity=".18"/>
+  <path d="M96 34c-21.54 0-39 17.33-39 38.55 0 27.27 33.87 50.61 39 54.13 5.13-3.52 39-26.86 39-54.13C135 51.33 117.54 34 96 34Z" fill="none" stroke="url(#markStroke192)" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M61 89h20l10-16 13 31 12-22h15" fill="none" stroke="#D8FBFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="126" cy="58" r="9" fill="#1AC8DB"/>
+</svg>
